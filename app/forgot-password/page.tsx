@@ -1,11 +1,11 @@
 import { ForgotPasswordForm } from "@/components/forgot-password-form";
 
-export default function Page() {
+export default function ForgotPasswordPage() {
   return (
-    <div className="flex min-h-svh w-full items-center justify-center p-6 md:p-10">
+    <main className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-blue-100 p-4">
       <div className="w-full max-w-sm">
         <ForgotPasswordForm />
       </div>
-    </div>
+    </main>
   );
 }
